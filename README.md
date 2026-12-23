@@ -41,13 +41,25 @@ public class Jenish {
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" /><br />C</td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="SQL" /><br />SQL</td>
   </tr>
-  <tr>
+<tr>
     <td align="center"><b>Frameworks</b></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="Spring Boot" /><br />Spring Boot</td>
-    <td align="center" width="110"></td>
-    <td align="center" width="110"></td>
-    <td align="center" width="110"></td>
-  </tr>
+    <td align="center" width="110">
+        <img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="Spring Boot" /><br />
+        Spring Boot
+    </td>
+    <td align="center" width="110">
+        <img src="https://img.icons8.com/fluency/96/lock.png" width="48" height="48" alt="Spring Security" /><br />
+        Spring Security
+    </td>
+    <td align="center" width="110">
+        <img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="48" height="48" alt="Spring AI" /><br />
+        Spring AI
+    </td>
+    <td align="center" width="110">
+        <img src="https://img.icons8.com/fluency/96/database.png" width="48" height="48" alt="Spring Data JPA" /><br />
+        Spring Data JPA
+    </td>
+</tr>
   <tr>
     <td align="center"><b>Databases</b></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" /><br />MySQL</td>
