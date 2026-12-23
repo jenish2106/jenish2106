@@ -52,7 +52,7 @@ public class Jenish {
     <td align="center"><b>Databases</b></td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" /><br />MySQL</td>
     <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" /><br />PostgreSQL</td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" /><br />MongoDB</td>
+    <td align="center" width="110"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mariadb/mariadb-original.svg" width="48" height="48" alt="MariaDB" /><br />MariaDB</td>
     <td align="center" width="110"></td>
   </tr>
   <tr>
